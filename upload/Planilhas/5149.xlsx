@@ -1,0 +1,814 @@
+
+
+
+
+
+                      <!--Julio - 03/10/06----------------------------------
+                    	 BLOQUEIO ACESSO NÃO AUTORIZADO-->
+                      <!--BLOQUEIO ACESSO NÃO AUTORIZADO-->
+
+
+
+<!---------------------------------------------------->
+                    
+                      <!---------------------------------------------------->
+
+
+
+
+
+
+<html>
+<title></title>
+<body>
+
+
+
+<table>
+
+
+        <tr>              
+            <td>01000000</td>
+            <td>ADOLFO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010000</td>
+            <td>INSPEÇÃO IRREGULARIDADES - OPEX</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010100</td>
+            <td>INSPEÇÃO IRREGULARIDADES - OPEX</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010101</td>
+            <td>INSP DETEC IRREG E FONT ALT SEM SUCES</td>
+            <td>200013968</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010102</td>
+            <td>INSP DETEC IRREG E FONT ALT COM SUCES</td>
+            <td>200013969</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010103</td>
+            <td>ADC CORTE ABAST EM VERIF LIG INAT CLAN</td>
+            <td>200013954</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010104</td>
+            <td>PRESERVAÇÃO DO LOCAL – DIURNO</td>
+            <td>100012299</td>
+            <td>H</td>
+            <td>0,0000</td>
+            <td>140,03</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010105</td>
+            <td>PRESERVAÇÃO DO LOCAL – NOTURNO</td>
+            <td>100012300</td>
+            <td>H</td>
+            <td>0,0000</td>
+            <td>186,19</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010106</td>
+            <td>ABERTURA DE BOLETIM DE OCORRÊNCIA (B.O.)</td>
+            <td>100012301</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>606,85</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010107</td>
+            <td>ADC TROCA CAVALETE DOMICILIAR</td>
+            <td>200013950</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010108</td>
+            <td>ADC CORR IRREG ABAST AG</td>
+            <td>200013952</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010109</td>
+            <td>CORR IRREG ABAST AG</td>
+            <td>200013953</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010110</td>
+            <td>ADC SERV OU BLITZ ALTERN P IDENT IRREG</td>
+            <td>200013970</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010111</td>
+            <td>PRE INSP P CARAC CONSU IRREG</td>
+            <td>200013971</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01020000</td>
+            <td>INSPEÇÃO IRREGULARIDADES - CAPEX</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01020100</td>
+            <td>INSPEÇÃO IRREGULARIDADES - CAPEX</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01020101</td>
+            <td>ADC SUB HIDR EM INSP DETEC IRRE FONT ALT</td>
+            <td>200013959</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030000</td>
+            <td>VERIFICAÇÃO IRREGULARIDADES - OPEX</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030100</td>
+            <td>VERIFICAÇÃO IRREGULARIDADES - OPEX</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030101</td>
+            <td>VERIFIC CONSU LIG INAT CLAN C REG SUCES</td>
+            <td>200013972</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030102</td>
+            <td>VERIFC COLETA DADOS COMERCIAIS</td>
+            <td>200013963</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030103</td>
+            <td>ADICIONAL DE SUPRESSÃO DO FORNECIMENTO DE ÁGUA - NO RAMAL DE ÁGUA, S/ REPOS DO PAV (SFMH)</td>
+            <td>100012294</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>73,46</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030104</td>
+            <td>LRP - PASSEIO CIMENTADO - SUPRESSAO / RELIGACAO DE LIGACAO DE AGUA</td>
+            <td>100012402</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>29,68</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040000</td>
+            <td>CORTE E SUPRESSÃO - OPEX</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040100</td>
+            <td>CORTE E SUPRESSÃO - OPEX</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040101</td>
+            <td>CORTE FORN AG C LACRE CORD VERMELHO</td>
+            <td>200013955</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040102</td>
+            <td>RESTAB C RETIRADA DE LACRE CORD VERMELHO</td>
+            <td>200013962</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040103</td>
+            <td>SUPRESSAO / CORTE DO FORNECIMENTO DE AGUA - NO CAVALETE</td>
+            <td>100011386</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>29,52</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040104</td>
+            <td>RELIGACAO / RESTABELECIMENTO DO FORNECIMENTO DE AGUA - NO CAVALETE</td>
+            <td>100011391</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>47,72</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040105</td>
+            <td>ENTREGA DE AVISO OU NOTIFIC</td>
+            <td>200013965</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040106</td>
+            <td>ADC P ENTREGA DE AVISO OU NOTIFIC</td>
+            <td>200013966</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040107</td>
+            <td>ADICIONAL DE PRECO P/ REPARO DE CAVALETE</td>
+            <td>100011366</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>122,50</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040108</td>
+            <td>ADICIONAL DE PRECO P/ REGULARIZACAO DE CAVALETE DOMICILIAR</td>
+            <td>100011365</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>310,10</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040109</td>
+            <td>ADICIONAL PARA TROCA DE REGISTRO DE CAVALETE - DN 20mm (SFMH)</td>
+            <td>100012148</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>24,68</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040110</td>
+            <td>ADC CONSTAT IRREG HIDR OU CAVALETE</td>
+            <td>200013948</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040111</td>
+            <td>LRP - PASSEIO CIMENTADO - SUPRESSAO / RELIGACAO DE LIGACAO DE AGUA</td>
+            <td>100012402</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>29,68</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040112</td>
+            <td>VISITA PRODUTIVA C EFETIVAÇÃO PAG</td>
+            <td>200013964</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040113</td>
+            <td>ADC RETIRADA HIDR NA FASE DE SUPRESSAO</td>
+            <td>200013960</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050000</td>
+            <td>HIDROMETRIA </td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060000</td>
+            <td>HIDROMETRIA - CAPEX</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060100</td>
+            <td>HIDROMETRIA - CAPEX</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060101</td>
+            <td>TROCA DE HIDROMETRO PREVENTIVA - CAPAC. ATE 10 M3 / H</td>
+            <td>100011378</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>58,13</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060102</td>
+            <td>TROCA DE HIDROMETRO CORRETIVA - CAPAC. ATE 10 M3 / H</td>
+            <td>100011379</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>66,21</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060103</td>
+            <td>TROCA HIDROMETRO DN 40MM 20 M3H</td>
+            <td>200013996</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060104</td>
+            <td>ADICIONAL DE PRECO P/ REPARO DE CAVALETE</td>
+            <td>100011366</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>122,50</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060105</td>
+            <td>ADICIONAL DE PRECO P/ REGULARIZACAO DE CAVALETE DOMICILIAR</td>
+            <td>100011365</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>310,10</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060106</td>
+            <td>ADICIONAL PARA TROCA DE REGISTRO DE CAVALETE - DN 20mm (SFMH)</td>
+            <td>100012148</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>24,68</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060107</td>
+            <td>ADIC TROCA REGISTRO CAVALETE 25MM</td>
+            <td>200014032</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060108</td>
+            <td>ADIC TROCA REGISTRO CAVALETE 40MM</td>
+            <td>200014033</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060109</td>
+            <td>TROCA REGISTRO CAVALETE 40MM</td>
+            <td>200014004</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060110</td>
+            <td>ADICIONAL PARA TROCA PREVENTIVA DE PÉ ENTRADA DO CAVALETE</td>
+            <td>100011371</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>117,73</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060111</td>
+            <td>ADC SUBST PE DE ENTRADA CAVALETE DN 25</td>
+            <td>200014022</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060112</td>
+            <td>ADC SUBST PE DE ENTRADA CAVALETE DN 40</td>
+            <td>200014023</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060113</td>
+            <td>ADICIONAL DE PRECO P/ TROCA DE CAVALETE DOMICILIAR</td>
+            <td>100011363</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>375,57</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060114</td>
+            <td>ADIC FORNEC INSTALAC CAVALETE DN 25MM</td>
+            <td>200014008</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060115</td>
+            <td>ADIC FORNEC INSTALAC CAVALETE DN 40MM</td>
+            <td>200014009</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060116</td>
+            <td>ADICIONAL DE PRECO P/ TROCA DE CAVALETE DOMICILIAR (SFMH)</td>
+            <td>100011376</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>195,32</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060117</td>
+            <td>ADIC INSTAL CAVALETE INOX DN 40</td>
+            <td>200014013</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060118</td>
+            <td>ADC CORTE POR INADIMPLENCIA</td>
+            <td>200013956</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060119</td>
+            <td>ADC CONSTAT IRREG COM CORTE</td>
+            <td>200013957</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060120</td>
+            <td>ADC CONSTAT IRREG</td>
+            <td>200013949</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060121</td>
+            <td>ADIC POR NEGOCIACAO DE DEBITOS</td>
+            <td>200013967</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060122</td>
+            <td>AFERICAO DE HIDRO IN LOCO ATE 5M3</td>
+            <td>200013961</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>0,00</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060123</td>
+            <td>LACRACAO DE HIDRÔMETRO</td>
+            <td>100011381</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>12,57</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060124</td>
+            <td>DESINCLINACAO DE HIDRÔMETROS</td>
+            <td>100011382</td>
+            <td>un</td>
+            <td>0,0000</td>
+            <td>13,86</td>
+            <td>0,000000</td>
+            
+        </tr>
+
+</table>
+
+
+
+</body>
+<html>

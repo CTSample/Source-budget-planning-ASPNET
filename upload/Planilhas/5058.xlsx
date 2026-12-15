@@ -1,0 +1,874 @@
+
+
+
+
+
+                      <!--Julio - 03/10/06----------------------------------
+                    	 BLOQUEIO ACESSO NÃO AUTORIZADO-->
+                      <!--BLOQUEIO ACESSO NÃO AUTORIZADO-->
+
+
+
+<!---------------------------------------------------->
+                    
+                      <!---------------------------------------------------->
+
+
+
+
+
+
+<html>
+<title></title>
+<body>
+
+
+
+<table>
+
+
+        <tr>              
+            <td>01000000</td>
+            <td>IMPLANTAÇÃO BOOSTER VILA CBA</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010000</td>
+            <td>CANTEIRO DE OBRAS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010100</td>
+            <td>CANTEIRO DE OBRAS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010101</td>
+            <td>CANTEIRO DE OBRAS TIPO 01 - FRENTE 01</td>
+            <td>500001      </td>
+            <td>GB</td>
+            <td>1,0000</td>
+            <td>10000,00</td>
+            <td>10000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01020000</td>
+            <td>SERVIÇOS TÉCNICOS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01020100</td>
+            <td>LOCAÇÃO E CADASTRO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01020101</td>
+            <td>LOCACAO DE OBRAS LOCALIZADAS</td>
+            <td>70010008    </td>
+            <td>EQD</td>
+            <td>1,0000</td>
+            <td>1414,36</td>
+            <td>1414,360000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01020102</td>
+            <td>CADASTRO DE OBRAS LOCALIZADAS</td>
+            <td>70010009    </td>
+            <td>EQD</td>
+            <td>1,0000</td>
+            <td>1827,79</td>
+            <td>1827,790000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01020103</td>
+            <td>LOCACAO ADUT/COL.T/INTERC.(ATE D=500MM)</td>
+            <td>70010003    </td>
+            <td>M</td>
+            <td>12,0000</td>
+            <td>1,80</td>
+            <td>21,600000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01020104</td>
+            <td>CADASTRO ADUT/COL.T/INTERC.(ATE D=500MM)</td>
+            <td>70010006    </td>
+            <td>M</td>
+            <td>12,0000</td>
+            <td>5,91</td>
+            <td>70,920000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030000</td>
+            <td>SERVIÇOS PRELIMINARES</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030100</td>
+            <td>TRANSITO E SEGURANÇA</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030101</td>
+            <td>SINALIZACAO DE TRAFEGO</td>
+            <td>70020004    </td>
+            <td>M</td>
+            <td>30,0000</td>
+            <td>6,64</td>
+            <td>199,200000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030200</td>
+            <td>PASSADIÇOS E TRAVESSIAS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030201</td>
+            <td>PASSADICOS DE MADEIRA PARA PEDESTRES</td>
+            <td>70020006    </td>
+            <td>M2</td>
+            <td>4,0000</td>
+            <td>157,29</td>
+            <td>629,160000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030202</td>
+            <td>PASSADICOS DE MADEIRA PARA VEICULOS</td>
+            <td>70020007    </td>
+            <td>M2</td>
+            <td>11,0000</td>
+            <td>125,58</td>
+            <td>1381,380000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030300</td>
+            <td>DESMATAMENTO E LIMPEZA</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01030301</td>
+            <td>ROCADA E CAPINA</td>
+            <td>70020014    </td>
+            <td>M2</td>
+            <td>16,5000</td>
+            <td>4,31</td>
+            <td>71,120000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040000</td>
+            <td>MOVIMENTO DE TERRA</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040100</td>
+            <td>ESCAVAÇÃO EM GERAL</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040101</td>
+            <td>RASPAGEM DA CAMADA SUPERFICIAL</td>
+            <td>70030041    </td>
+            <td>M2</td>
+            <td>16,5000</td>
+            <td>2,11</td>
+            <td>34,820000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040102</td>
+            <td>ESCAV.MECANIZ.DE AREA EM SOLO NAO ROCH.</td>
+            <td>70030042    </td>
+            <td>M3</td>
+            <td>8,5000</td>
+            <td>4,79</td>
+            <td>40,720000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040200</td>
+            <td>ESC.MECANIZ.DE VALAS EM SOLO NÃO ROCHOSO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040201</td>
+            <td>ESC.MECAN.VALAS SOLO N.ROCH.ATE 2,00M(C)</td>
+            <td>70030081    </td>
+            <td>M3</td>
+            <td>18,0000</td>
+            <td>6,72</td>
+            <td>120,960000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040300</td>
+            <td>ATERRO DE VALAS, POÇOS E CAVAS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040301</td>
+            <td>ATERRO VL/PC/CV COMP.MEC.S/G.C.(C)</td>
+            <td>70030031    </td>
+            <td>M3</td>
+            <td>7,9500</td>
+            <td>7,69</td>
+            <td>61,140000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040400</td>
+            <td>CARGA, TRANSPORTE E DESCARGA</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040401</td>
+            <td>CARGA E DESCARGA - SOLO(C)</td>
+            <td>70030102    </td>
+            <td>M3</td>
+            <td>25,0000</td>
+            <td>4,19</td>
+            <td>104,750000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01040402</td>
+            <td>TRANSPORTE MATERIAL ESCAVADO - SOLO(C)</td>
+            <td>70030103    </td>
+            <td>M3Q</td>
+            <td>500,0000</td>
+            <td>1,68</td>
+            <td>840,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050000</td>
+            <td>FUNDAÇÕES E ESTRUTURAS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050100</td>
+            <td>AÇOS PARA CONCRETO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050101</td>
+            <td>ARMACAO EM ACO CA-50</td>
+            <td>70070135    </td>
+            <td>KG</td>
+            <td>150,0000</td>
+            <td>14,54</td>
+            <td>2181,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050102</td>
+            <td>ARMACAO EM ACO CA-60</td>
+            <td>70070136    </td>
+            <td>KG</td>
+            <td>5,0000</td>
+            <td>17,82</td>
+            <td>89,100000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050103</td>
+            <td>ARMACAO EM TELA DE ACO</td>
+            <td>70070137    </td>
+            <td>KG</td>
+            <td>96,0000</td>
+            <td>11,85</td>
+            <td>1137,600000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050200</td>
+            <td>ANCORAGEM EM CONCRETO PARA PEÇAS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050201</td>
+            <td>ANCORAGEM EM CONCR.P/CURVA 45G 150MM</td>
+            <td>70070109    </td>
+            <td>un</td>
+            <td>2,0000</td>
+            <td>161,95</td>
+            <td>323,900000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050202</td>
+            <td>ANCORAGEM EM CONCR.P/CURVA 90G/TE 150MM</td>
+            <td>70070115    </td>
+            <td>un</td>
+            <td>2,0000</td>
+            <td>276,57</td>
+            <td>553,140000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050300</td>
+            <td>BROCAS DE CONCRETO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050301</td>
+            <td>BROCA DE CONCRETO, DIAMETRO 20CM</td>
+            <td>70070040    </td>
+            <td>M</td>
+            <td>18,0000</td>
+            <td>115,62</td>
+            <td>2081,160000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050400</td>
+            <td>LASTROS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050401</td>
+            <td>LASTRO DE PEDRA BRITADA(C)</td>
+            <td>70070054    </td>
+            <td>M3</td>
+            <td>1,0000</td>
+            <td>183,30</td>
+            <td>183,300000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050500</td>
+            <td>CONCRETO NÃO ESTRUTURAL</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050501</td>
+            <td>CONCRETO NAO ESTRUT.MIN.150KG CIMENTO/M3</td>
+            <td>70070142    </td>
+            <td>M3</td>
+            <td>1,6200</td>
+            <td>752,01</td>
+            <td>1218,260000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050600</td>
+            <td>FORMAS PARA CONCRETO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050601</td>
+            <td>FORMA PLANA DE MADEIRA - ESTRUTURA</td>
+            <td>70070127    </td>
+            <td>M2</td>
+            <td>16,2000</td>
+            <td>160,84</td>
+            <td>2605,610000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050700</td>
+            <td>CAIXA DE ALVENARIA 1/2 TIJOLO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050701</td>
+            <td>CAIXA DE ALVENARIA 1/2 TIJOLO 1,00X0,80M</td>
+            <td>70070258    </td>
+            <td>M</td>
+            <td>1,0000</td>
+            <td>1708,58</td>
+            <td>1708,580000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050702</td>
+            <td>CAIXA DE ALVENARIA 1/2 TIJOLO 0,60X0,60M</td>
+            <td>70070255    </td>
+            <td>M</td>
+            <td>1,8000</td>
+            <td>1139,10</td>
+            <td>2050,380000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050800</td>
+            <td>DISPOSIT.ESPECIAIS E ESTRUT.ACESSÓRIAS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050801</td>
+            <td>DISPOSITIVO PROTEÇÃO P/REGISTRO</td>
+            <td>70070342    </td>
+            <td>un</td>
+            <td>2,0000</td>
+            <td>330,18</td>
+            <td>660,360000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050900</td>
+            <td>CONCR.ESTR.P/ESTR.CONT.C/SOLO/G.AGRESS.</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01050901</td>
+            <td>CONCR.ESTR.CONT.C/SOLO/G.AGR.FCK=30,0MPA</td>
+            <td>70070147    </td>
+            <td>M3</td>
+            <td>5,0500</td>
+            <td>829,58</td>
+            <td>4189,380000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01051000</td>
+            <td>CAIXA DE ALVENARIA 1 TIJOLO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01051001</td>
+            <td>CAIXA DE ALVENARIA 1 TIJOLO 1,50X2,00M</td>
+            <td>70070252    </td>
+            <td>M</td>
+            <td>1,0000</td>
+            <td>5052,86</td>
+            <td>5052,860000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01051100</td>
+            <td>LAJE PRÉ-FABRICADA</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01051101</td>
+            <td>LAJE PRE-FABRIC.H.8 P/FORRO C/CAPA 3CM</td>
+            <td>70070176    </td>
+            <td>M2</td>
+            <td>5,0000</td>
+            <td>240,47</td>
+            <td>1202,350000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060000</td>
+            <td>ESCORAMENTOS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060100</td>
+            <td>ESTRUTURAS DE ESCORAMENTO - MADEIRA</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01060101</td>
+            <td>PONTALETEAMENTO(C)</td>
+            <td>70040009    </td>
+            <td>M2</td>
+            <td>21,0000</td>
+            <td>14,25</td>
+            <td>299,250000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01070000</td>
+            <td>FECHAMENTO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01070100</td>
+            <td>ALVENARIA</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01070101</td>
+            <td>ALVEN.ELEV.BLOCO CONCRETO 19X19X39CM</td>
+            <td>70110014    </td>
+            <td>M2</td>
+            <td>46,5000</td>
+            <td>203,92</td>
+            <td>9482,280000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01070102</td>
+            <td>ALVEN.C/ELEMENTO VAZADO CONCRETO</td>
+            <td>70110017    </td>
+            <td>M2</td>
+            <td>1,5000</td>
+            <td>415,51</td>
+            <td>623,270000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01070200</td>
+            <td>ESQUADRIAS METÁLICAS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01070201</td>
+            <td>PORTA ALUMINIO C/2 FOLHAS</td>
+            <td>70110056    </td>
+            <td>M2</td>
+            <td>4,1400</td>
+            <td>748,48</td>
+            <td>3098,710000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01080000</td>
+            <td>ASSENTAMENTO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01080100</td>
+            <td>ASS.TUBOS/PEÇAS PVC/PEAD/RPVC/DEFOFO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01080101</td>
+            <td>ASS.50MM PVC RIG/RPVC/DEFOFO C/JE(C)</td>
+            <td>70080093    </td>
+            <td>M</td>
+            <td>12,0000</td>
+            <td>1,29</td>
+            <td>15,480000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01080200</td>
+            <td>ASS.TUBOS/PEÇAS EM FERRO FUNDIDO C/JE</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01080201</td>
+            <td>ASS.80MM, EM FOFO C/JE(C)</td>
+            <td>70080136    </td>
+            <td>M</td>
+            <td>4,0000</td>
+            <td>6,95</td>
+            <td>27,800000</td>
+            
+        </tr>
+
+</table>
+
+
+
+</body>
+<html>

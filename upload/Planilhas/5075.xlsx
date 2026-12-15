@@ -1,0 +1,922 @@
+
+
+
+
+
+                      <!--Julio - 03/10/06----------------------------------
+                    	 BLOQUEIO ACESSO NÃO AUTORIZADO-->
+                      <!--BLOQUEIO ACESSO NÃO AUTORIZADO-->
+
+
+
+<!---------------------------------------------------->
+                    
+                      <!---------------------------------------------------->
+
+
+
+
+
+
+<html>
+<title></title>
+<body>
+
+
+
+<table>
+
+
+        <tr>              
+            <td>01000000</td>
+            <td>COORDENAÇÃO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010000</td>
+            <td>BANCO DE PREÇOS PARA ESTUDOS, PROJETOS E SERVIÇOS DE APOIO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010100</td>
+            <td>RECURSOS HUMANOS - HONORÁRIOS DIRETOS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010101</td>
+            <td>COORDENADOR</td>
+            <td>74000002    </td>
+            <td>H</td>
+            <td>4032,0000</td>
+            <td>521,24</td>
+            <td>2101639,680000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>01010102</td>
+            <td>ENGENHEIRO - PLENO</td>
+            <td>74000004    </td>
+            <td>H</td>
+            <td>4032,0000</td>
+            <td>237,74</td>
+            <td>958567,680000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02000000</td>
+            <td>MODELAGEM HIDRÁULICA</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010000</td>
+            <td>SERVIÇOS ESPECIAIS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010100</td>
+            <td>CONSTRUÇÃO DE MODELO HIDRÁULICO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010101</td>
+            <td>CONSTRUÇÃO DE MODELO HIDRÁULICO - TIPO A</td>
+            <td>329621      </td>
+            <td>un</td>
+            <td>3,0000</td>
+            <td>80000,00</td>
+            <td>240000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010102</td>
+            <td>CONSTRUÇÃO DE MODELO HIDRÁULICO - TIPO B</td>
+            <td>329622      </td>
+            <td>un</td>
+            <td>7,0000</td>
+            <td>60000,00</td>
+            <td>420000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010103</td>
+            <td>CONSTRUÇÃO DE MODELO HIDRÁULICO - TIPO C</td>
+            <td>329623      </td>
+            <td>un</td>
+            <td>19,0000</td>
+            <td>45000,00</td>
+            <td>855000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010104</td>
+            <td>CONSTRUÇÃO DE MODELO HIDRÁULICO - TIPO D</td>
+            <td>329624      </td>
+            <td>un</td>
+            <td>64,0000</td>
+            <td>40000,00</td>
+            <td>2560000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010105</td>
+            <td>CONSTRUÇÃO DE MODELO HIDRÁULICO - TIPO E</td>
+            <td>329625      </td>
+            <td>un</td>
+            <td>56,0000</td>
+            <td>25000,00</td>
+            <td>1400000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010106</td>
+            <td>CONSTRUÇÃO DE MODELO HIDRÁULICO - TIPO F</td>
+            <td>329626      </td>
+            <td>un</td>
+            <td>176,0000</td>
+            <td>19500,00</td>
+            <td>3432000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010200</td>
+            <td>REVISÃO DE MODELO HIDRÁULICO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010201</td>
+            <td>REVISÃO DE MODELO HIDRÁULICO - TIPO G</td>
+            <td>329627      </td>
+            <td>un</td>
+            <td>2,0000</td>
+            <td>56000,00</td>
+            <td>112000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010202</td>
+            <td>REVISÃO DE MODELO HIDRÁULICO - TIPO H</td>
+            <td>329628      </td>
+            <td>un</td>
+            <td>1,0000</td>
+            <td>42000,00</td>
+            <td>42000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010203</td>
+            <td>REVISÃO DE MODELO HIDRÁULICO - TIPO I</td>
+            <td>329629      </td>
+            <td>un</td>
+            <td>15,0000</td>
+            <td>31500,00</td>
+            <td>472500,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010204</td>
+            <td>REVISÃO DE MODELO HIDRÁULICO - TIPO J</td>
+            <td>329630      </td>
+            <td>un</td>
+            <td>35,0000</td>
+            <td>28000,00</td>
+            <td>980000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010205</td>
+            <td>REVISÃO DE MODELO HIDRÁULICO - TIPO K</td>
+            <td>329631      </td>
+            <td>un</td>
+            <td>23,0000</td>
+            <td>17500,00</td>
+            <td>402500,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010206</td>
+            <td>REVISÃO DE MODELO HIDRÁULICO - TIPO L</td>
+            <td>329632      </td>
+            <td>un</td>
+            <td>28,0000</td>
+            <td>13650,00</td>
+            <td>382200,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010300</td>
+            <td>CALIBRAÇÃO DE MODELO HIDRÁULICO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010301</td>
+            <td>CALIBRAÇÃO DE MODELO HIDRÁULICO - TIPO A</td>
+            <td>329633      </td>
+            <td>un</td>
+            <td>5,0000</td>
+            <td>55000,00</td>
+            <td>275000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010302</td>
+            <td>CALIBRAÇÃO DE MODELO HIDRÁULICO - TIPO B</td>
+            <td>329634      </td>
+            <td>un</td>
+            <td>8,0000</td>
+            <td>30000,00</td>
+            <td>240000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010303</td>
+            <td>CALIBRAÇÃO DE MODELO HIDRÁULICO - TIPO C</td>
+            <td>329635      </td>
+            <td>un</td>
+            <td>34,0000</td>
+            <td>26500,00</td>
+            <td>901000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010304</td>
+            <td>CALIBRAÇÃO DE MODELO HIDRÁULICO - TIPO D</td>
+            <td>329636      </td>
+            <td>un</td>
+            <td>99,0000</td>
+            <td>26000,00</td>
+            <td>2574000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010305</td>
+            <td>CALIBRAÇÃO DE MODELO HIDRÁULICO - TIPO E</td>
+            <td>329637      </td>
+            <td>un</td>
+            <td>79,0000</td>
+            <td>25500,00</td>
+            <td>2014500,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010306</td>
+            <td>CALIBRAÇÃO DE MODELO HIDRÁULICO - TIPO F</td>
+            <td>329638      </td>
+            <td>un</td>
+            <td>204,0000</td>
+            <td>15000,00</td>
+            <td>3060000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010400</td>
+            <td>SOFTWARE DE MODELAGEM HIDRÁULICA</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>02010401</td>
+            <td>LICENÇAS DE SOFTWARE</td>
+            <td>329658      </td>
+            <td>un</td>
+            <td>1584,0000</td>
+            <td>1000,00</td>
+            <td>1584000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>03000000</td>
+            <td>ESTUDO DE CONCEPÇÃO E OTIMIZAÇÃO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>03010000</td>
+            <td>ESTUDO DE CONCEPÇÃO E OTIMIZAÇÃO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>03010100</td>
+            <td>ESTUDO DE OTIMIZAÇÃO - MODELO HIDRÁULICO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>03010101</td>
+            <td>ESTUDO DE OTIMIZAÇÃO - TIPO A</td>
+            <td>329639      </td>
+            <td>un</td>
+            <td>5,0000</td>
+            <td>90000,00</td>
+            <td>450000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>03010102</td>
+            <td>ESTUDO DE OTIMIZAÇÃO - TIPO B</td>
+            <td>329640      </td>
+            <td>un</td>
+            <td>8,0000</td>
+            <td>88000,00</td>
+            <td>704000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>03010103</td>
+            <td>ESTUDO DE OTIMIZAÇÃO - TIPO C</td>
+            <td>329641      </td>
+            <td>un</td>
+            <td>34,0000</td>
+            <td>66000,00</td>
+            <td>2244000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>03010104</td>
+            <td>ESTUDO DE OTIMIZAÇÃO - TIPO D</td>
+            <td>329642      </td>
+            <td>un</td>
+            <td>99,0000</td>
+            <td>47000,00</td>
+            <td>4653000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>03010105</td>
+            <td>ESTUDO DE OTIMIZAÇÃO - TIPO E</td>
+            <td>329643      </td>
+            <td>un</td>
+            <td>79,0000</td>
+            <td>44000,00</td>
+            <td>3476000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>03010106</td>
+            <td>ESTUDO DE OTIMIZAÇÃO - TIPO F</td>
+            <td>329644      </td>
+            <td>un</td>
+            <td>204,0000</td>
+            <td>43900,00</td>
+            <td>8955600,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>04000000</td>
+            <td>PACOTE TÉCNICO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>04010000</td>
+            <td>PACOTE TÉCNICO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>04010100</td>
+            <td>PACOTE TÉCNICO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>04010101</td>
+            <td>PACOTE TÉCNICO - TIPO A</td>
+            <td>329645      </td>
+            <td>un</td>
+            <td>5,0000</td>
+            <td>30500,00</td>
+            <td>152500,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>04010102</td>
+            <td>PACOTE TÉCNICO - TIPO B</td>
+            <td>329646      </td>
+            <td>un</td>
+            <td>8,0000</td>
+            <td>23000,00</td>
+            <td>184000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>04010103</td>
+            <td>PACOTE TÉCNICO - TIPO C</td>
+            <td>329647      </td>
+            <td>un</td>
+            <td>30,0000</td>
+            <td>22000,00</td>
+            <td>660000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>04010104</td>
+            <td>PACOTE TÉCNICO - TIPO D</td>
+            <td>329648      </td>
+            <td>un</td>
+            <td>50,0000</td>
+            <td>21500,00</td>
+            <td>1075000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>04010105</td>
+            <td>PACOTE TÉCNICO - TIPO E</td>
+            <td>329649      </td>
+            <td>un</td>
+            <td>40,0000</td>
+            <td>16300,00</td>
+            <td>652000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>04010106</td>
+            <td>PACOTE TÉCNICO - TIPO F</td>
+            <td>329650      </td>
+            <td>un</td>
+            <td>40,0000</td>
+            <td>15500,00</td>
+            <td>620000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05000000</td>
+            <td>SERVIÇOS OPERACIONAIS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010000</td>
+            <td>BANCO DE PREÇOS PARA ESTUDOS, PROJETOS E SERVIÇOS DE APOIO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010100</td>
+            <td>RECURSOS HUMANOS - HONORÁRIOS DIRETOS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010101</td>
+            <td>ENGENHEIRO - PLENO</td>
+            <td>74000004    </td>
+            <td>H</td>
+            <td>4032,0000</td>
+            <td>237,74</td>
+            <td>958567,680000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010102</td>
+            <td>ENGENHEIRO DE SEGURANCA DO TRABALHO</td>
+            <td>74000067    </td>
+            <td>H</td>
+            <td>4032,0000</td>
+            <td>229,17</td>
+            <td>924013,440000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010103</td>
+            <td>AUXILIAR TECNICO</td>
+            <td>74000009    </td>
+            <td>H</td>
+            <td>40320,0000</td>
+            <td>73,60</td>
+            <td>2967552,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010104</td>
+            <td>TECNICO NIVEL MEDIO</td>
+            <td>74000011    </td>
+            <td>H</td>
+            <td>40320,0000</td>
+            <td>98,72</td>
+            <td>3980390,400000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010105</td>
+            <td>TECNICO DE SEGURANCA DO TRABALHO</td>
+            <td>74000068    </td>
+            <td>H</td>
+            <td>6048,0000</td>
+            <td>96,56</td>
+            <td>583994,880000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010106</td>
+            <td>AUXILIAR ADMINISTRATIVO</td>
+            <td>74000078    </td>
+            <td>H</td>
+            <td>4032,0000</td>
+            <td>48,40</td>
+            <td>195148,800000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010200</td>
+            <td>RECURSOS MATERIAIS</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010201</td>
+            <td>ALUG VEIC GRUPO S-1 HATCH DE 1.0 A 1.6</td>
+            <td>74000571    </td>
+            <td>MES</td>
+            <td>240,0000</td>
+            <td>2778,85</td>
+            <td>666924,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010202</td>
+            <td>ALUG DE VEIC CAMINHONETES ATE 770 KG</td>
+            <td>74000572    </td>
+            <td>MES</td>
+            <td>240,0000</td>
+            <td>3873,05</td>
+            <td>929532,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010203</td>
+            <td>TRANSP EM VEIC HATCH DE 1.0 A 1.6</td>
+            <td>74000574    </td>
+            <td>KM</td>
+            <td>300000,0000</td>
+            <td>0,82</td>
+            <td>246000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010204</td>
+            <td>TRANSP EM VEIC CAMINHONET ATE 770 KG</td>
+            <td>74000575    </td>
+            <td>KM</td>
+            <td>300000,0000</td>
+            <td>1,00</td>
+            <td>300000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010300</td>
+            <td>MEDIÇÕES DE VARIÁVEIS EM CAMPO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010301</td>
+            <td>MEDIÇÃO SES TIPO 1</td>
+            <td>329651      </td>
+            <td>un</td>
+            <td>20,0000</td>
+            <td>6400,00</td>
+            <td>128000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010302</td>
+            <td>MEDIÇÃO SES TIPO 2</td>
+            <td>329652      </td>
+            <td>un</td>
+            <td>200,0000</td>
+            <td>8400,00</td>
+            <td>1680000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010303</td>
+            <td>MEDIÇÃO SES TIPO 3</td>
+            <td>329653      </td>
+            <td>un</td>
+            <td>40,0000</td>
+            <td>13800,00</td>
+            <td>552000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010304</td>
+            <td>MEDIÇÃO SES TIPO 4</td>
+            <td>329654      </td>
+            <td>un</td>
+            <td>40,0000</td>
+            <td>8756,55</td>
+            <td>350262,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010305</td>
+            <td>MEDIÇÃO SES TIPO 5</td>
+            <td>329655      </td>
+            <td>un</td>
+            <td>20,0000</td>
+            <td>10200,00</td>
+            <td>204000,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010306</td>
+            <td>MEDIÇÃO SES TIPO 6</td>
+            <td>329656      </td>
+            <td>un</td>
+            <td>2,0000</td>
+            <td>17600,00</td>
+            <td>35200,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>05010307</td>
+            <td>MEDIÇÃO SAA TIPO 7</td>
+            <td>329657      </td>
+            <td>un</td>
+            <td>8500,0000</td>
+            <td>645,00</td>
+            <td>5482500,000000</td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>06000000</td>
+            <td>ESCRITÓRIO DE APOIO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>06010000</td>
+            <td>ESCRITÓRIO DE APOIO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>06010100</td>
+            <td>ALUGUEL DE ESCRITÓRIO DE APOIO</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            
+        </tr>
+
+
+        <tr>              
+            <td>06010101</td>
+            <td>ESCRITÓRIO DE APOIO 200M2</td>
+            <td>329659      </td>
+            <td>un</td>
+            <td>24,0000</td>
+            <td>70000,00</td>
+            <td>1680000,000000</td>
+            
+        </tr>
+
+</table>
+
+
+
+</body>
+<html>
